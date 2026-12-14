@@ -5,3 +5,7 @@ Version history
 V-1.0 | 2026-12-14 | Initial proposed sequence with atomic reservation and alternate flows.
 V-1.1 | 2026-12-14 | Clarified conditional atomic reservation, committed ID confirmation and rejection without new reservation; aligned with DOC-01 V-1.1.
 Scope: Booking only; rescheduling is covered by FR-04 and T-04 scenarios.
+
+PNG exports and link verification
+PNG exports completed: SS-05 to SS-11 (design/V-1.0/) and SS-18 (design/V-1.1/, revised D-SQ-01) are present alongside their editable .drawio sources.
+Link verification: all seven encoded links in design/V-1.0/HMS_Drawio_Links.html and the V-1.1 link in design/V-1.1/HMS_Appointment_Booking_V-1.1_Light_Link.html were decoded and match their .drawio sources (cell ID sets). Live editor re-import was not performed; review and approval remain pending.

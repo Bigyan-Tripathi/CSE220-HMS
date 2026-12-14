@@ -1,6 +1,6 @@
 # Hospital Management System (HMS)
 
-**CSE 220 — Software Engineering Project · V-1.1 revisions (Draft) · V-1.0 baseline retained**
+**CSE 220 — Software Engineering Project · V-1.1/V-1.2 revisions (Draft) · V-1.0 baseline retained**
 
 > **Academic documentation and design simulation.** This repository records a proposed web-based Hospital Management System through the Agile Scrum lifecycle — requirements engineering, UML design, test design, sprint planning and software configuration management. No operational system, deployed application or real patient data is involved; all stakeholder roles are simulated, all sprint dates are proposed simulation dates, and every review and approval is still pending.
 
@@ -57,7 +57,7 @@ The project is deliberately a **documentation and design simulation**. Artifacts
 | EP-03 | Laboratory & Pharmacy | US-07, US-08 |
 | EP-04 | Finance & Administration | US-09, US-10 |
 
-The current **Product Backlog V-1.2** (`DOC-05`, `project-management/Product_Backlog_V-1.2.xlsx`) contains all ten user stories and 40 acceptance criteria (four measurable criteria per story, `AC-xx-01` to `AC-xx-04`). V-1.2 clarifies `AC-04-01` and `AC-04-04` to align with **FR-04 V-1.1** (atomic reservation, committed confirmation and preserving the original appointment on failed reschedule); scope and story-point estimates are unchanged. The earlier **Product Backlog V-1.1** is retained at `project-management/Product_Backlog_V-1.1.xlsx`.
+The current **Product Backlog V-1.2** (`DOC-05`, `project-management/Product_Backlog_V-1.2.xlsx`) contains all ten user stories and 40 acceptance criteria (four measurable criteria per story, `AC-xx-01` to `AC-xx-04`). V-1.2 clarifies `AC-04-01` and `AC-04-04` to align with **FR-04 V-1.1** (atomic reservation, committed confirmation and preserving the original appointment on failed reschedule); scope and story-point estimates are unchanged. The earlier **Product Backlog V-1.1** is retained at `project-management/Product_Backlog_V-1.1.xlsx` as the original sprint-planning baseline for `DOC-06` and `DOC-07`; **V-1.2** is the latest revision.
 
 ## Methodology — Agile Scrum
 
@@ -98,7 +98,7 @@ Simulated ceremonies: stand-ups on 17 and 24 November 2026; sprint review and re
 
 Simulated ceremonies: stand-ups on 1 and 9 December 2026; sprint review and retrospective on 11 December 2026.
 
-> **Status note:** The sprint plans and the Gantt schedule (`DOC-11`) record the documentation tasks as completed per the team's Trello board, and the Trello screenshots provide that evidence. No working application, executed test or stakeholder sign-off is claimed.
+> **Status note:** `Sprint1_Tasks.xlsx` and `Sprint2_Tasks.xlsx` (`DOC-06`, `DOC-07`) are **initial sprint planning** snapshots — every task is recorded as **To Do** at planning time. The Trello screenshots and the Gantt schedule (`DOC-11`) record the later **documentation completion** (`Done – documentation`) reported by the team. No working application, executed test or stakeholder sign-off is claimed.
 
 ## UML Design
 
@@ -183,15 +183,17 @@ CSE220-HMS/
 │       ├── Deployment_Plan.docx                  (DOC-13)
 │       └── Maintenance_Plan.docx                 (DOC-14)
 └── version-control/
-    ├── V-1.1/
+    ├── V-1.2/
     │   └── Version_Control_Document.docx         (DOC-12, latest)
+    ├── V-1.1/
+    │   └── Version_Control_Document.docx         (DOC-12, retained)
     ├── Version_Control_Document.docx             (DOC-12, V-1.0 baseline)
     └── github-screenshots/
         ├── SS-16_GitHub_Repository.png
         └── SS-17_GitHub_Commit_History.png
 ```
 
-Reserved workspace folder `documentation/` remains empty for later stages. The V-1.0 baseline artifacts and `Product_Backlog_V-1.1.xlsx` are preserved alongside the V-1.1 revisions and V-1.2 backlog.
+Reserved workspace folder `documentation/` remains empty for later stages. The V-1.0 baseline artifacts and `Product_Backlog_V-1.1.xlsx` are preserved alongside the V-1.1 revisions, the V-1.2 backlog and the DOC-12 V-1.1/V-1.2 register.
 
 ## Deliverables
 
@@ -208,7 +210,7 @@ Reserved workspace folder `documentation/` remains empty for later stages. The V
 | DOC-09 | Test Summary Matrix (SP-1, SP-2) | V-1.1 | `testing/V-1.1/Test_Matrix.xlsx` (V-1.0 retained) |
 | DOC-10 | Sprint Ceremonies (simulated) | V-1.0 | `project-management/Sprint_Ceremonies.docx` |
 | DOC-11 | Agile-Aligned Gantt Schedule | V-1.0 | `project-management/Gantt_Chart.xlsx`, `Gantt_Chart.png` |
-| DOC-12 | Configuration and Version History Register | V-1.1 | `version-control/V-1.1/Version_Control_Document.docx` (V-1.0 retained) |
+| DOC-12 | Configuration and Version History Register | V-1.2 | `version-control/V-1.2/Version_Control_Document.docx` (V-1.1 and V-1.0 retained) |
 | DOC-13 | Deployment and Rollback Plan | V-1.0 | `deployment/V-1.0/Deployment_Plan.docx` |
 | DOC-14 | Maintenance and Change Control Plan | V-1.0 | `deployment/V-1.0/Maintenance_Plan.docx` |
 | — | UML Design Package (`D-UC-01`–`D-ACT-02`, 7 diagrams; D-SQ-01 revised) | V-1.0 / V-1.1 | `design/V-1.0/` (baseline), `design/V-1.1/` (revised D-SQ-01, SS-18) |
@@ -227,4 +229,4 @@ All artifacts are **Draft** status with review and approval pending. Version his
 
 ---
 
-**Course:** CSE 220 — Software Engineering · **Project:** Hospital Management System · **Version:** V-1.1 revisions (Draft) · V-1.0 baseline retained · **Last updated:** 14 December 2026
+**Course:** CSE 220 — Software Engineering · **Project:** Hospital Management System · **Version:** V-1.1/V-1.2 revisions (Draft) · V-1.0 baseline retained · **Last updated:** 14 December 2026
