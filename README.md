@@ -1,6 +1,6 @@
 # Hospital Management System (HMS)
 
-**CSE 220 — Software Engineering Project · V-1.0 (Draft)**
+**CSE 220 — Software Engineering Project · V-1.1 revisions (Draft) · V-1.0 baseline retained**
 
 > **Academic documentation and design simulation.** This repository records a proposed web-based Hospital Management System through the Agile Scrum lifecycle — requirements engineering, UML design, test design, sprint planning and software configuration management. No operational system, deployed application or real patient data is involved; all stakeholder roles are simulated, all sprint dates are proposed simulation dates, and every review and approval is still pending.
 
@@ -31,7 +31,7 @@ The project is deliberately a **documentation and design simulation**. Artifacts
 
 - **Course instructor / approver:** Gaman Aryal *(approval pending)*
 - **Stakeholder:** Hospital administrator *(simulated role)*
-- **Status:** V-1.0 drafts — team review and instructor approval pending
+- **Status:** V-1.0 baseline and V-1.1/V-1.2 revisions — drafts; team review and instructor approval pending
 
 ## The Ten Modules
 
@@ -57,7 +57,7 @@ The project is deliberately a **documentation and design simulation**. Artifacts
 | EP-03 | Laboratory & Pharmacy | US-07, US-08 |
 | EP-04 | Finance & Administration | US-09, US-10 |
 
-The **Product Backlog V-1.1** (`DOC-05`) contains all ten user stories and 40 acceptance criteria (four measurable criteria per story, `AC-xx-01` to `AC-xx-04`).
+The current **Product Backlog V-1.2** (`DOC-05`, `project-management/Product_Backlog_V-1.2.xlsx`) contains all ten user stories and 40 acceptance criteria (four measurable criteria per story, `AC-xx-01` to `AC-xx-04`). V-1.2 clarifies `AC-04-01` and `AC-04-04` to align with **FR-04 V-1.1** (atomic reservation, committed confirmation and preserving the original appointment on failed reschedule); scope and story-point estimates are unchanged. The earlier **Product Backlog V-1.1** is retained at `project-management/Product_Backlog_V-1.1.xlsx`.
 
 ## Methodology — Agile Scrum
 
@@ -100,9 +100,9 @@ Simulated ceremonies: stand-ups on 1 and 9 December 2026; sprint review and retr
 
 > **Status note:** The sprint plans and the Gantt schedule (`DOC-11`) record the documentation tasks as completed per the team's Trello board, and the Trello screenshots provide that evidence. No working application, executed test or stakeholder sign-off is claimed.
 
-## UML Design (V-1.0)
+## UML Design
 
-Seven Draw.io diagrams with editable `.drawio` sources, PNG exports (`SS-05`–`SS-11`) and an HTML link index are stored in `design/V-1.0/`:
+The **V-1.0 baseline** — seven Draw.io diagrams with editable `.drawio` sources, PNG exports (`SS-05`–`SS-11`) and an HTML link index — remains unchanged in `design/V-1.0/`:
 
 | Diagram ID | Diagram | Requirements covered |
 | --- | --- | --- |
@@ -116,10 +116,21 @@ Seven Draw.io diagrams with editable `.drawio` sources, PNG exports (`SS-05`–`
 
 `HMS_Drawio_Links.html` lists the seven diagrams with links that open each editable diagram in the Draw.io editor; `Design_Register.txt` documents coverage, notation and scope.
 
+The **V-1.1 revision** in `design/V-1.1/` updates only the appointment booking sequence **D-SQ-01** to align with **DOC-01 V-1.1**:
+
+- `D-SQ-01.drawio` — clarified conditional atomic reservation, committed booking-ID confirmation and rejection without a new reservation
+- `Design_Register.txt` — updated V-1.1 version history and scope
+- `HMS_Appointment_Booking_V-1.1_Light_Link.html` — light-mode Draw.io link for the revised diagram
+- `SS-18_D-SQ-01_Appointment_Booking_V-1.1.png` — exported revised sequence screenshot
+
+The other V-1.0 diagrams remain the current versions and are not duplicated in `design/V-1.1/`.
+
 ## Testing Status
 
-- **80 test scenarios** are designed in `Test_Cases.xlsx` — 8 per ticket (`T-01`–`T-10`, four positive and four negative), across the levels **Unit, Integration, System and User Acceptance** (10 of each level per sprint).
-- `Test_Matrix.xlsx` summarises both sprints: **0 passed · 0 failed · 80 pending · 0 executed**.
+The **V-1.1** testing documents (`DOC-08` Test Scenarios / Test Cases and `DOC-09` Test Summary Matrix) are in `testing/V-1.1/`; the V-1.0 versions remain unchanged in `testing/V-1.0/`.
+
+- **80 test scenarios** are designed in `Test_Cases.xlsx` — 8 per ticket (`T-01`–`T-10`, four positive and four negative), across the levels **Unit, Integration, System and User Acceptance** (10 of each level per sprint). V-1.1 refines the T-04 FR-04 checks for concurrent booking and failed rescheduling; IDs and totals are unchanged.
+- `Test_Matrix.xlsx` summarises both sprints: **0 passed · 0 failed · 80 pending · 0 executed**, aligned with `Test_Cases.xlsx` V-1.1.
 - Every test case has status **Pending** with actual output **Not executed**. No implementation exists, so no test has been run and no result is claimed.
 
 ## Repository Structure
@@ -128,55 +139,71 @@ Seven Draw.io diagrams with editable `.drawio` sources, PNG exports (`SS-05`–`
 CSE220-HMS/
 ├── README.md
 ├── requirements/
-│   └── V-1.0/
-│       ├── Functional_Requirements.docx          (DOC-01)
-│       ├── Non_Functional_Requirements.docx      (DOC-02)
-│       ├── Stakeholder_Analysis.docx             (DOC-03)
-│       └── Requirement_Gathering_Techniques.docx (DOC-04)
+│   ├── V-1.0/
+│   │   ├── Functional_Requirements.docx          (DOC-01, baseline)
+│   │   ├── Non_Functional_Requirements.docx      (DOC-02)
+│   │   ├── Stakeholder_Analysis.docx             (DOC-03)
+│   │   └── Requirement_Gathering_Techniques.docx (DOC-04)
+│   └── V-1.1/
+│       └── Functional_Requirements.docx          (DOC-01, latest)
 ├── design/
-│   └── V-1.0/
-│       ├── D-UC-01.drawio · D-UC-02.drawio
-│       ├── D-CL-01.drawio
-│       ├── D-SQ-01.drawio · D-SQ-02.drawio
-│       ├── D-ACT-01.drawio · D-ACT-02.drawio
-│       ├── SS-05_…_Core_Operations.drawio.png   (7 PNG exports)
-│       ├── HMS_Drawio_Links.html
+│   ├── V-1.0/
+│   │   ├── D-UC-01.drawio · D-UC-02.drawio
+│   │   ├── D-CL-01.drawio
+│   │   ├── D-SQ-01.drawio · D-SQ-02.drawio
+│   │   ├── D-ACT-01.drawio · D-ACT-02.drawio
+│   │   ├── SS-05_…_Core_Operations.drawio.png   (7 PNG exports, SS-05–SS-11)
+│   │   ├── HMS_Drawio_Links.html
+│   │   ├── Design_Register.txt
+│   │   └── README.txt
+│   └── V-1.1/
+│       ├── D-SQ-01.drawio                        (revised)
 │       ├── Design_Register.txt
-│       └── README.txt
+│       ├── HMS_Appointment_Booking_V-1.1_Light_Link.html
+│       └── SS-18_D-SQ-01_Appointment_Booking_V-1.1.png
 ├── testing/
-│   └── V-1.0/
-│       ├── Test_Cases.xlsx                       (DOC-08)
-│       └── Test_Matrix.xlsx                      (DOC-09)
-└── project-management/
-    ├── Product_Backlog_V-1.1.xlsx                (DOC-05)
-    ├── Sprint1_Tasks.xlsx                        (DOC-06)
-    ├── Sprint2_Tasks.xlsx                        (DOC-07)
-    ├── Sprint_Ceremonies.docx                    (DOC-10)
-    ├── Gantt_Chart.xlsx / Gantt_Chart.png        (DOC-11)
-    ├── SS-04_Product_Backlog.png
-    ├── sprint1-trello-screenshots/               (SS-01, SS-02, SS-12, SS-13)
-    └── sprint2-trello-screenshots/               (SS-03, SS-14, SS-15)
+│   ├── V-1.0/
+│   │   ├── Test_Cases.xlsx                       (DOC-08, baseline)
+│   │   └── Test_Matrix.xlsx                      (DOC-09, baseline)
+│   └── V-1.1/
+│       ├── Test_Cases.xlsx                       (DOC-08, latest)
+│       └── Test_Matrix.xlsx                      (DOC-09, latest)
+├── project-management/
+│   ├── Product_Backlog_V-1.1.xlsx                (DOC-05, retained)
+│   ├── Product_Backlog_V-1.2.xlsx                (DOC-05, latest)
+│   ├── Sprint1_Tasks.xlsx                        (DOC-06)
+│   ├── Sprint2_Tasks.xlsx                        (DOC-07)
+│   ├── Sprint_Ceremonies.docx                    (DOC-10)
+│   ├── Gantt_Chart.xlsx / Gantt_Chart.png        (DOC-11)
+│   ├── SS-04_Product_Backlog.png
+│   ├── sprint1-trello-screenshots/               (SS-01, SS-02, SS-12, SS-13)
+│   └── sprint2-trello-screenshots/               (SS-03, SS-14, SS-15)
+└── version-control/
+    └── github-screenshots/
+        ├── SS-16_GitHub_Repository.png
+        └── SS-17_GitHub_Commit_History.png
 ```
 
-Reserved workspace folders (`deployment/`, `documentation/`, `version-control/`, and `V-1.1/` working folders) exist in the local workspace for later stages and are not yet populated.
+Reserved workspace folders (`deployment/`, `documentation/`) remain empty for later stages. The V-1.0 baseline artifacts and `Product_Backlog_V-1.1.xlsx` are preserved alongside the V-1.1 revisions and V-1.2 backlog.
 
 ## Deliverables
 
 | Document ID | Deliverable | Version | Location |
 | --- | --- | --- | --- |
-| DOC-01 | Functional Requirements Specification | V-1.0 | `requirements/V-1.0/Functional_Requirements.docx` |
+| DOC-01 | Functional Requirements Specification | V-1.1 | `requirements/V-1.1/Functional_Requirements.docx` (V-1.0 retained) |
 | DOC-02 | Non-Functional Requirements Specification | V-1.0 | `requirements/V-1.0/Non_Functional_Requirements.docx` |
 | DOC-03 | Stakeholder Analysis | V-1.0 | `requirements/V-1.0/Stakeholder_Analysis.docx` |
 | DOC-04 | Requirement Gathering Techniques | V-1.0 | `requirements/V-1.0/Requirement_Gathering_Techniques.docx` |
-| DOC-05 | Product Backlog, Epics & Acceptance Criteria | V-1.1 | `project-management/Product_Backlog_V-1.1.xlsx` |
+| DOC-05 | Product Backlog, Epics & Acceptance Criteria | V-1.2 | `project-management/Product_Backlog_V-1.2.xlsx` (V-1.1 retained) |
 | DOC-06 | Sprint 1 Task Planning & Capacity | V-1.0 | `project-management/Sprint1_Tasks.xlsx` |
 | DOC-07 | Sprint 2 Task Planning & Capacity | V-1.0 | `project-management/Sprint2_Tasks.xlsx` |
-| DOC-08 | Test Scenarios / Test Cases (`T-01`–`T-10`) | V-1.0 | `testing/V-1.0/Test_Cases.xlsx` |
-| DOC-09 | Test Summary Matrix (SP-1, SP-2) | V-1.0 | `testing/V-1.0/Test_Matrix.xlsx` |
+| DOC-08 | Test Scenarios / Test Cases (`T-01`–`T-10`) | V-1.1 | `testing/V-1.1/Test_Cases.xlsx` (V-1.0 retained) |
+| DOC-09 | Test Summary Matrix (SP-1, SP-2) | V-1.1 | `testing/V-1.1/Test_Matrix.xlsx` (V-1.0 retained) |
 | DOC-10 | Sprint Ceremonies (simulated) | V-1.0 | `project-management/Sprint_Ceremonies.docx` |
 | DOC-11 | Agile-Aligned Gantt Schedule | V-1.0 | `project-management/Gantt_Chart.xlsx`, `Gantt_Chart.png` |
-| — | UML Design Package (`D-UC-01`–`D-ACT-02`, 7 diagrams) | V-1.0 | `design/V-1.0/` |
+| — | UML Design Package (`D-UC-01`–`D-ACT-02`, 7 diagrams; D-SQ-01 revised) | V-1.0 / V-1.1 | `design/V-1.0/` (baseline), `design/V-1.1/` (revised D-SQ-01, SS-18) |
 | — | Trello sprint evidence (8 screenshots) | — | `project-management/` |
+| — | GitHub repository & commit-history evidence (SS-16, SS-17) | — | `version-control/github-screenshots/` |
 
 All artifacts are **Draft** status with review and approval pending. Version history for each artifact is preserved inside the document or workbook itself.
 
@@ -190,4 +217,4 @@ All artifacts are **Draft** status with review and approval pending. Version his
 
 ---
 
-**Course:** CSE 220 — Software Engineering · **Project:** Hospital Management System · **Version:** V-1.0 (Draft) · **Last updated:** 14 December 2026
+**Course:** CSE 220 — Software Engineering · **Project:** Hospital Management System · **Version:** V-1.1 revisions (Draft) · V-1.0 baseline retained · **Last updated:** 14 December 2026
