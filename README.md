@@ -183,7 +183,9 @@ CSE220-HMS/
 │       ├── Deployment_Plan.docx                  (DOC-13)
 │       └── Maintenance_Plan.docx                 (DOC-14)
 └── version-control/
-    ├── Version_Control_Document.docx             (DOC-12)
+    ├── V-1.1/
+    │   └── Version_Control_Document.docx         (DOC-12, latest)
+    ├── Version_Control_Document.docx             (DOC-12, V-1.0 baseline)
     └── github-screenshots/
         ├── SS-16_GitHub_Repository.png
         └── SS-17_GitHub_Commit_History.png
@@ -206,7 +208,7 @@ Reserved workspace folder `documentation/` remains empty for later stages. The V
 | DOC-09 | Test Summary Matrix (SP-1, SP-2) | V-1.1 | `testing/V-1.1/Test_Matrix.xlsx` (V-1.0 retained) |
 | DOC-10 | Sprint Ceremonies (simulated) | V-1.0 | `project-management/Sprint_Ceremonies.docx` |
 | DOC-11 | Agile-Aligned Gantt Schedule | V-1.0 | `project-management/Gantt_Chart.xlsx`, `Gantt_Chart.png` |
-| DOC-12 | Configuration and Version History Register | V-1.0 | `version-control/Version_Control_Document.docx` |
+| DOC-12 | Configuration and Version History Register | V-1.1 | `version-control/V-1.1/Version_Control_Document.docx` (V-1.0 retained) |
 | DOC-13 | Deployment and Rollback Plan | V-1.0 | `deployment/V-1.0/Deployment_Plan.docx` |
 | DOC-14 | Maintenance and Change Control Plan | V-1.0 | `deployment/V-1.0/Maintenance_Plan.docx` |
 | — | UML Design Package (`D-UC-01`–`D-ACT-02`, 7 diagrams; D-SQ-01 revised) | V-1.0 / V-1.1 | `design/V-1.0/` (baseline), `design/V-1.1/` (revised D-SQ-01, SS-18) |
