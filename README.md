@@ -178,13 +178,17 @@ CSE220-HMS/
 │   ├── SS-04_Product_Backlog.png
 │   ├── sprint1-trello-screenshots/               (SS-01, SS-02, SS-12, SS-13)
 │   └── sprint2-trello-screenshots/               (SS-03, SS-14, SS-15)
+├── deployment/
+│   └── V-1.0/
+│       └── Deployment_Plan.docx                  (DOC-13)
 └── version-control/
+    ├── Version_Control_Document.docx             (DOC-12)
     └── github-screenshots/
         ├── SS-16_GitHub_Repository.png
         └── SS-17_GitHub_Commit_History.png
 ```
 
-Reserved workspace folders (`deployment/`, `documentation/`) remain empty for later stages. The V-1.0 baseline artifacts and `Product_Backlog_V-1.1.xlsx` are preserved alongside the V-1.1 revisions and V-1.2 backlog.
+Reserved workspace folder `documentation/` remains empty for later stages. The V-1.0 baseline artifacts and `Product_Backlog_V-1.1.xlsx` are preserved alongside the V-1.1 revisions and V-1.2 backlog.
 
 ## Deliverables
 
@@ -202,6 +206,7 @@ Reserved workspace folders (`deployment/`, `documentation/`) remain empty for la
 | DOC-10 | Sprint Ceremonies (simulated) | V-1.0 | `project-management/Sprint_Ceremonies.docx` |
 | DOC-11 | Agile-Aligned Gantt Schedule | V-1.0 | `project-management/Gantt_Chart.xlsx`, `Gantt_Chart.png` |
 | DOC-12 | Configuration and Version History Register | V-1.0 | `version-control/Version_Control_Document.docx` |
+| DOC-13 | Deployment and Rollback Plan | V-1.0 | `deployment/V-1.0/Deployment_Plan.docx` |
 | — | UML Design Package (`D-UC-01`–`D-ACT-02`, 7 diagrams; D-SQ-01 revised) | V-1.0 / V-1.1 | `design/V-1.0/` (baseline), `design/V-1.1/` (revised D-SQ-01, SS-18) |
 | — | Trello sprint evidence (8 screenshots) | — | `project-management/` |
 | — | GitHub repository & commit-history evidence (SS-16, SS-17) | — | `version-control/github-screenshots/` |
