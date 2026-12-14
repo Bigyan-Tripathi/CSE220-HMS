@@ -1,0 +1,15 @@
+HMS UML DESIGN REGISTER — V-1.0 (Draft; team review and instructor approval pending)
+Course: CSE 220 | Project: Hospital Management System | Documentation/design simulation
+Proposed author for design: Previous Sunuwar; proposed reviewer: Suryadeep Chaudhary; stakeholder: simulated hospital administrator; approver: Gaman Aryal (pending).
+Created/updated: 14 December 2026. Version history: V-1.0 — initial proposed UML design.
+
+Diagram ID | Coverage | Notation / purpose
+D-UC-01 | FR-01–05 | Actors, use cases, system boundary, associations, include arrows from booking/rescheduling to mandatory availability check. Registered user represents all sign-in roles.
+D-UC-02 | FR-06–10 | Actors, system boundary, use cases, associations, include arrows for successful dispensing validation and stock deduction. Authorization is a precondition for protected use cases. No extend relationship is forced where requirements do not specify independent optional behavior.
+D-CL-01 | FR-01–10 | Classes, private attributes (-), public operations (+), associations, multiplicity and composition. Patient profiles may be created without a login; doctor slots have at most one active reservation; line items are owned by their aggregate. Report service reads appointment, payment and stock data.
+D-SQ-01 | FR-01, FR-04, NFR-04 | Participants, lifelines, synchronous messages, dashed returns, alt guarded outcomes; repository performs atomic booking to prevent duplicate reservations.
+D-SQ-02 | FR-06, FR-08, NFR-04 | Distinct doctor and pharmacist lifelines in one illustrated timeline, messages and alt guards; atomic validation and stock deduction avoids negative inventory.
+D-ACT-01 | FR-01, FR-04, FR-05 | Initial/final nodes, action nodes, decision and merge nodes, guarded control flows; invalid input returns to recording, unauthorized access stops.
+D-ACT-02 | FR-07, NFR-02 | Initial/final nodes, actions, decisions, merge nodes, guards; incomplete result is corrected and unauthorized publication stops.
+
+Scope: These are conceptual design diagrams, not implemented application evidence. All IDs correspond to requirements and sprint backlog. Detailed NFR targets and audit/security controls remain in requirements documents and test design; UML examples are not exhaustive. PNG exports are to be produced from the editable source using Draw.io. Editable XML and encoded links were checked programmatically; live editor import and exports require verification.
