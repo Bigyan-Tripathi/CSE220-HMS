@@ -1,0 +1,7 @@
+D-SQ-01 | Appointment booking sequence | FR-01, FR-04, NFR-04 | SP-1
+Assigned design responsibility: Previous Sunuwar
+Status: Draft; review and approval pending
+Version history
+V-1.0 | 2026-12-14 | Initial proposed sequence with atomic reservation and alternate flows.
+V-1.1 | 2026-12-14 | Clarified conditional atomic reservation, committed ID confirmation and rejection without new reservation; aligned with DOC-01 V-1.1.
+Scope: Booking only; rescheduling is covered by FR-04 and T-04 scenarios.
