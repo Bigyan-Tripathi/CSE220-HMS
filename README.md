@@ -32,6 +32,7 @@ The project is deliberately a **documentation and design simulation**. Artifacts
 - **Course instructor / approver:** Gaman Aryal *(approval pending)*
 - **Stakeholder:** Hospital administrator *(simulated role)*
 - **Status:** V-1.0 baseline and V-1.1/V-1.2 revisions — drafts; team review and instructor approval pending
+- **GitHub collaborators (confirmed):** both teammates have accepted their collaborator invitations with write access — Previous Sunuwar ([@thelearner777](https://github.com/thelearner777)) and Suryadeep Chaudhary ([@suryadipchaudhary538-gif](https://github.com/suryadipchaudhary538-gif)); repository owner/admin is Bigyan Tripathi ([@Bigyan-Tripathi](https://github.com/Bigyan-Tripathi)). Evidence: `version-control/github-screenshots/SS-19_GitHub_Collaborators.png`.
 
 ## The Ten Modules
 
@@ -190,7 +191,8 @@ CSE220-HMS/
     ├── Version_Control_Document.docx             (DOC-12, V-1.0 baseline)
     └── github-screenshots/
         ├── SS-16_GitHub_Repository.png
-        └── SS-17_GitHub_Commit_History.png
+        ├── SS-17_GitHub_Commit_History.png
+        └── SS-19_GitHub_Collaborators.png
 ```
 
 Reserved workspace folder `documentation/` remains empty for later stages. The V-1.0 baseline artifacts and `Product_Backlog_V-1.1.xlsx` are preserved alongside the V-1.1 revisions, the V-1.2 backlog and the DOC-12 V-1.1/V-1.2 register.
@@ -215,7 +217,7 @@ Reserved workspace folder `documentation/` remains empty for later stages. The V
 | DOC-14 | Maintenance and Change Control Plan | V-1.0 | `deployment/V-1.0/Maintenance_Plan.docx` |
 | — | UML Design Package (`D-UC-01`–`D-ACT-02`, 7 diagrams; D-SQ-01 revised) | V-1.0 / V-1.1 | `design/V-1.0/` (baseline), `design/V-1.1/` (revised D-SQ-01, SS-18) |
 | — | Trello sprint evidence (8 screenshots) | — | `project-management/` |
-| — | GitHub repository & commit-history evidence (SS-16, SS-17) | — | `version-control/github-screenshots/` |
+| — | GitHub repository, commit-history & collaborator evidence (SS-16, SS-17, SS-19) | — | `version-control/github-screenshots/` |
 
 All artifacts are **Draft** status with review and approval pending. Version history for each artifact is preserved inside the document or workbook itself.
 
