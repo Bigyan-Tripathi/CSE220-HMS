@@ -180,7 +180,8 @@ CSE220-HMS/
 │   └── sprint2-trello-screenshots/               (SS-03, SS-14, SS-15)
 ├── deployment/
 │   └── V-1.0/
-│       └── Deployment_Plan.docx                  (DOC-13)
+│       ├── Deployment_Plan.docx                  (DOC-13)
+│       └── Maintenance_Plan.docx                 (DOC-14)
 └── version-control/
     ├── Version_Control_Document.docx             (DOC-12)
     └── github-screenshots/
@@ -207,6 +208,7 @@ Reserved workspace folder `documentation/` remains empty for later stages. The V
 | DOC-11 | Agile-Aligned Gantt Schedule | V-1.0 | `project-management/Gantt_Chart.xlsx`, `Gantt_Chart.png` |
 | DOC-12 | Configuration and Version History Register | V-1.0 | `version-control/Version_Control_Document.docx` |
 | DOC-13 | Deployment and Rollback Plan | V-1.0 | `deployment/V-1.0/Deployment_Plan.docx` |
+| DOC-14 | Maintenance and Change Control Plan | V-1.0 | `deployment/V-1.0/Maintenance_Plan.docx` |
 | — | UML Design Package (`D-UC-01`–`D-ACT-02`, 7 diagrams; D-SQ-01 revised) | V-1.0 / V-1.1 | `design/V-1.0/` (baseline), `design/V-1.1/` (revised D-SQ-01, SS-18) |
 | — | Trello sprint evidence (8 screenshots) | — | `project-management/` |
 | — | GitHub repository & commit-history evidence (SS-16, SS-17) | — | `version-control/github-screenshots/` |
